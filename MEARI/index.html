@@ -143,14 +143,14 @@ button.play svg{width:14px;height:14px}
 <section class="sec" aria-label="Demo video">
   <div class="sechead"><span class="label" data-i18n="vlab">Streaming · Korean news clips</span><h2 data-i18n="vh">Demo videos</h2>
     <p class="muted" data-i18n="vp">MEARI translates each clip frame by frame as it streams. Stereo: left channel is MEARI's English speech, right channel is the original Korean (7 dB lower). Headphones recommended.</p></div>
-  <div class="vbtns" role="tablist"><button type="button" class="vbtn on" data-i="0"><span data-i18n="v0">Central bank speech</span></button><button type="button" class="vbtn" data-i="1"><span data-i18n="v1">Press briefing</span></button><button type="button" class="vbtn" data-i="2"><span data-i18n="v2">News anchor · budget</span></button><button type="button" class="vbtn" data-i="3"><span data-i18n="v3">Weather forecast</span></button></div>
+  <div class="vbtns" role="tablist"><button type="button" class="vbtn on" data-i="0"><span data-i18n="v2">News anchor · budget</span></button><button type="button" class="vbtn" data-i="1"><span data-i18n="v1">Press briefing</span></button><button type="button" class="vbtn" data-i="2"><span data-i18n="v0">Central bank speech</span></button><button type="button" class="vbtn" data-i="3"><span data-i18n="v3">Weather forecast</span></button></div>
   <div class="video" id="video" style="scroll-margin-top:24px">
-    <video id="vplayer" controls preload="metadata" playsinline src="video/bok_speech.mp4"></video>
+    <video id="vplayer" controls preload="metadata" playsinline src="video/kbs_budget_anchor.mp4"></video>
   </div>
-  <p class="muted" style="font-size:13px"><span data-i18n="vsrc">Selected examples. Source videos (rights belong to their owners, used for research demonstration only):</span> <a href="https://www.youtube.com/watch?v=Api3Y-gosT8" target="_blank" rel="noopener">1</a> · <a href="https://www.youtube.com/watch?v=PvtE0JKd8gw" target="_blank" rel="noopener">2</a> · <a href="https://www.youtube.com/watch?v=fcYutJ7kXmo" target="_blank" rel="noopener">3</a> · <a href="https://www.youtube.com/watch?v=C41V3epwhKc" target="_blank" rel="noopener">4</a>.</p>
+  <p class="muted" style="font-size:13px"><span data-i18n="vsrc">Selected examples. Source videos (rights belong to their owners, used for research demonstration only):</span> <a href="https://www.youtube.com/watch?v=fcYutJ7kXmo" target="_blank" rel="noopener">1</a> · <a href="https://www.youtube.com/watch?v=PvtE0JKd8gw" target="_blank" rel="noopener">2</a> · <a href="https://www.youtube.com/watch?v=Api3Y-gosT8" target="_blank" rel="noopener">3</a> · <a href="https://www.youtube.com/watch?v=C41V3epwhKc" target="_blank" rel="noopener">4</a>.</p>
 </section>
 <script>
-(()=>{const F=["video/bok_speech.mp4", "video/ytn_briefing.mp4", "video/kbs_budget_anchor.mp4", "video/kbs_weather.mp4"];const v=document.getElementById('vplayer');
+(()=>{const F=["video/kbs_budget_anchor.mp4", "video/ytn_briefing.mp4", "video/bok_speech.mp4", "video/kbs_weather.mp4"];   /* (12/02) ordered by how soon the English starts */const v=document.getElementById('vplayer');
 document.querySelectorAll('.vbtn').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;v.src=F[i];
 document.querySelectorAll('.vbtn').forEach(x=>x.classList.toggle('on',x===b));v.play().catch(()=>{});}));})();
 </script>
