@@ -12,7 +12,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "The Hoya plant is dried up. Could you please give it some water?",
-    "comet": 0.902,
+    "comet": 0.995,
     "good": [
      "Hoya"
     ],
@@ -22,7 +22,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "The Koya plants are dried. Could you please give them some water?",
-    "comet": 0.874,
+    "comet": 0.876,
     "good": [],
     "bad": [
      "Koya"
@@ -32,7 +32,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "This pothos is dry. Could you get it some water?",
-    "comet": 0.713,
+    "comet": 0.756,
     "good": [],
     "bad": [
      "pothos"
@@ -42,7 +42,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "The plant is dry, could you please water it?",
-    "comet": 0.846,
+    "comet": 0.976,
     "good": [],
     "bad": [
      "The plant"
@@ -64,7 +64,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "The Mariana Region Disaster Management Agency stated that no national damage had been reported.",
-    "comet": 0.843,
+    "comet": 0.829,
     "good": [
      "Mariana"
     ],
@@ -74,7 +74,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "The Korean Marijuana Disaster Management Agency stated that no national damage had been reported.",
-    "comet": 0.75,
+    "comet": 0.682,
     "good": [],
     "bad": [
      "Korean Marijuana"
@@ -84,7 +84,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "They say the Mariana Disaster Management Agency has confirmed that no damage was reported Thank you. Thank you.",
-    "comet": 0.74,
+    "comet": 0.243,
     "good": [
      "Mariana"
     ],
@@ -96,7 +96,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "The North Berrien Disaster Management Agency has not reported any national damage.",
-    "comet": 0.795,
+    "comet": 0.629,
     "good": [],
     "bad": [
      "North Berrien"
@@ -118,7 +118,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "At the summit of a mountain north of Mecca, this cave stands completely isolated from the rest of the world.",
-    "comet": 0.907,
+    "comet": 0.955,
     "good": [
      "Mecca"
     ],
@@ -128,7 +128,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "At the summit of a wooded area in the middle of the Mokkas, this cave is completely isolated from the rest of the world.",
-    "comet": 0.847,
+    "comet": 0.653,
     "good": [],
     "bad": [
      "Mokkas"
@@ -138,7 +138,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "It was in a mountain valley in the north of Mecca nestled at the very top that a cave stood completely isolated from the rest of the world.",
-    "comet": 0.842,
+    "comet": 0.715,
     "good": [
      "Mecca"
     ],
@@ -148,7 +148,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "In the mountains north of Begge, there is a place located at the top of the mountain, and this cave is completely isolated from the rest of the world.",
-    "comet": 0.832,
+    "comet": 0.702,
     "good": [],
     "bad": [
      "Begge"
@@ -170,7 +170,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "Yesterday morning, two police officers were killed and more than 20 others were injured in an explosive vehicle bomb at a police station in Gaziantep, Turkey.",
-    "comet": 0.864,
+    "comet": 0.978,
     "good": [
      "Gaziantep, Turkey"
     ],
@@ -180,7 +180,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "Two policemen were killed and other people were injured, as many as many others, after a vehicle bomb exploded at the police station in Kizhiyentet Taro in Turkey yesterday morning.",
-    "comet": 0.766,
+    "comet": 0.646,
     "good": [],
     "bad": [
      "Kizhiyentet Taro"
@@ -190,7 +190,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "Hi! Yesterday morning, a Gaziantep in Turkey, a vehicle bomb exploded at a police station, killing two police officers and injuring more than 20 others.",
-    "comet": 0.825,
+    "comet": 0.762,
     "good": [
      "Gaziantep"
     ],
@@ -202,7 +202,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "Yesterday morning in Gaziantep, Turkey, a car bomb exploded at a police station, killing two police officers and injuring more than 20 other people.",
-    "comet": 0.876,
+    "comet": 0.986,
     "good": [
      "Gaziantep, Turkey"
     ],
@@ -224,7 +224,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "As it became that difficult to meet friends, we check each other's news on KakaoTalk or Instagram and keep in touch. But even though we can't see each other that often, I'm really grateful that my friends still stay in touch with me.",
-    "comet": 0.857,
+    "comet": 0.855,
     "good": [
      "KakaoTalk",
      "Instagram"
@@ -235,7 +235,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "I'm really grateful to the friends I keep in touch with. Even though we don't get to see each other that often, since meeting friends has become so difficult that we can no longer even.",
-    "comet": 0.769,
+    "comet": 0.676,
     "good": [],
     "bad": [],
     "audio": "audio/k_covid_author173_26_female_5_2/sft.mp3"
@@ -243,7 +243,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "Since meeting friends got that hard, you started checking up on each other through Kakao Talk or Instagram and keeping in touch, but not being able to meet this often and having friends to still keep in touch. I'm really grateful.",
-    "comet": 0.794,
+    "comet": 0.476,
     "good": [
      "Kakao Talk",
      "Instagram"
@@ -254,7 +254,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "It's that hard to meet friends now, so I use KakaoTalk or Instagram to check on each other's news and keep in touch. But it's not like we meet up often, but we keep in touch, and I'm really thankful for that.",
-    "comet": 0.844,
+    "comet": 0.864,
     "good": [
      "KakaoTalk",
      "Instagram"
@@ -277,7 +277,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "How did you send the DM from Instagram?",
-    "comet": 0.861,
+    "comet": 0.972,
     "good": [
      "DM from Instagram"
     ],
@@ -287,7 +287,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "How did you send that DM?",
-    "comet": 0.779,
+    "comet": 0.951,
     "good": [
      "DM"
     ],
@@ -297,7 +297,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "How do you send a DM on Instagram?",
-    "comet": 0.925,
+    "comet": 1.0,
     "good": [
      "DM on Instagram"
     ],
@@ -307,7 +307,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "How do I send a DM on Instagram?",
-    "comet": 0.948,
+    "comet": 1.0,
     "good": [
      "DM on Instagram"
     ],
@@ -329,7 +329,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "Such discoveries also provide insight into the evolution of feathers in birds.",
-    "comet": 0.923,
+    "comet": 0.994,
     "good": [
      "feathers in birds"
     ],
@@ -339,7 +339,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "Such realizations also provide insight into the evolution of feathers and birds.",
-    "comet": 0.872,
+    "comet": 0.916,
     "good": [
      "feathers"
     ],
@@ -349,7 +349,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "That discovery also exists in birds and gives clues about how guitars evolved.",
-    "comet": 0.69,
+    "comet": 0.274,
     "good": [],
     "bad": [
      "guitars"
@@ -359,7 +359,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "Such a discovery is also important for understanding the evolution of guitars.",
-    "comet": 0.714,
+    "comet": 0.5,
     "good": [],
     "bad": [
      "guitars"
@@ -381,7 +381,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "Do not defile the site by scratching or scribbling on the structures.",
-    "comet": 0.864,
+    "comet": 0.932,
     "good": [
      "scratching or scribbling"
     ],
@@ -391,7 +391,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "not make a mess of the event by scraping or graffitiing the structures.",
-    "comet": 0.823,
+    "comet": 0.733,
     "good": [],
     "bad": [],
     "audio": "audio/f_01791/sft.mp3"
@@ -399,7 +399,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "underpass or even in work sites don't litter or deface them",
-    "comet": 0.617,
+    "comet": 0.424,
     "good": [],
     "bad": [
      "underpass or even in work sites"
@@ -409,7 +409,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "The scratching or vandalizing structures and dirtying the site.",
-    "comet": 0.718,
+    "comet": 0.554,
     "good": [],
     "bad": [],
     "audio": "audio/f_01791/gemini.mp3"
@@ -429,7 +429,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "The crust is approximately 70 kilometers deep, and the distant side is approximately 100 kilometers thick.",
-    "comet": 0.841,
+    "comet": 0.978,
     "good": [
      "70 kilometers",
      "100 kilometers thick"
@@ -440,7 +440,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "It is about 70 kilometers to the nearby side and 100 kilometers to the distant side in visual range.",
-    "comet": 0.571,
+    "comet": 0.671,
     "good": [],
     "bad": [],
     "audio": "audio/f_01827/sft.mp3"
@@ -448,7 +448,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "The time is on the near side. The far side is about 100 kilometers thick.",
-    "comet": 0.616,
+    "comet": 0.562,
     "good": [],
     "bad": [
      "The time is on the near side."
@@ -458,7 +458,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "The closest one is about 70 kilometers away and the farther one is about 100 kilometers.",
-    "comet": 0.611,
+    "comet": 0.879,
     "good": [],
     "bad": [
      "70 kilometers away"
@@ -480,7 +480,7 @@ window.CARDS = [
    {
     "sys": "meari",
     "asr": "Due to the large number of attendees, most were unable to enter the funeral, which was held in St. Peter's Square.",
-    "comet": 0.832,
+    "comet": 0.972,
     "good": [
      "St. Peter's Square"
     ],
@@ -490,7 +490,7 @@ window.CARDS = [
    {
     "sys": "sft",
     "asr": "Unable to enter the funeral ceremony held in St. Peter's Square because too many attendees made up most of them.",
-    "comet": 0.681,
+    "comet": 0.451,
     "good": [],
     "bad": [],
     "audio": "audio/f_01764/sft.mp3"
@@ -498,7 +498,7 @@ window.CARDS = [
    {
     "sys": "gpt",
     "asr": "So, to attend, we post it so widely that too many people want to come. So most couldn't enter the funeral held at St. Peter's Square.",
-    "comet": 0.671,
+    "comet": 0.238,
     "good": [],
     "bad": [
      "we post it so widely"
@@ -508,7 +508,7 @@ window.CARDS = [
    {
     "sys": "gemini",
     "asr": "The number of attendees was so large that most of them were held in St. Peter's Square for the funeral.",
-    "comet": 0.772,
+    "comet": 0.725,
     "good": [],
     "bad": [
      "most of them were held"
