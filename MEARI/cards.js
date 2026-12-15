@@ -11,8 +11,8 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "The Hoya plants are dried out. Could you please give them some water?",
-    "comet": 0.992,
+    "asr": "The Hoya plants are dry. Could you please give them some water?",
+    "comet": 0.997,
     "good": [
      "Hoya"
     ],
@@ -63,8 +63,8 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "Mariana Disaster Management Agency said that no national damage had been reported.",
-    "comet": 0.681,
+    "asr": "Mariana Disaster Management Agency stated that no national lie damage had been reported.",
+    "comet": 0.587,
     "good": [
      "Mariana"
     ],
@@ -117,8 +117,8 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "At the top of a mountain north of Mecca, the cave sits completely isolated from the rest of the world.",
-    "comet": 0.965,
+    "asr": "This cave, situated atop a mountain north of Mecca, is completely isolated from the rest of the world.",
+    "comet": 0.987,
     "good": [
      "Mecca"
     ],
@@ -169,8 +169,8 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "Yesterday morning, two police officers were killed and more than 20 others injured in a vehicle bomb that exploded at a police station in Gaziantep 2, Gaza, Turkey.",
-    "comet": 0.854,
+    "asr": "Last morning, two police officers were killed and more than 20 others were injured in a vehicle bomb that exploded at a police station in Gaziantep 2, Turkey.",
+    "comet": 0.936,
     "good": [
      "Gaziantep"
     ],
@@ -223,8 +223,8 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "As it has become that difficult to meet friends, we keep checking up on each other and communicating through Kakao Talk or Instagram, and I'm truly grateful to have friends who stay in touch even though we can't meet that often.",
-    "comet": 0.901,
+    "asr": "As it has become that difficult to meet friends, we check up on each other through Kakao Talk or Instagram and keep in touch. Even though we can't meet this often, I'm truly grateful to my friends who keep in touch with me.",
+    "comet": 0.869,
     "good": [
      "Kakao Talk",
      "Instagram"
@@ -380,10 +380,10 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "Do not defile the site by scratching or scribbling on the structure.",
-    "comet": 0.928,
+    "asr": "Do not dirty the site by scraping or scribbling on the structure.",
+    "comet": 0.939,
     "good": [
-     "scratching or scribbling"
+     "scraping or scribbling"
     ],
     "bad": [],
     "audio": "audio/f_01791/meari.mp3"
@@ -428,10 +428,10 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "The crust is approximately 70 kilometers thick to the near side and about 100 kilometers thick to the distant side.",
-    "comet": 0.952,
+    "asr": "The crust is approximately 70 kilometers thick the near side and 100 kilometers thick the distant side.",
+    "comet": 0.903,
     "good": [
-     "70 kilometers thick",
+     "70 kilometers",
      "100 kilometers thick"
     ],
     "bad": [],
@@ -470,6 +470,56 @@ window.CARDS = [
  {
   "section": "quality",
   "set": "fleurs",
+  "id": "fleurs_01764",
+  "title": "St. Peter's Square",
+  "note": "Meari keeps the meaning: most people could not get in.",
+  "ko": "참석한 인원수가 너무 많은 나머지 대부분이 성 베드로 광장에서 치러진 장례식에 입장할 수 없었습니다",
+  "ref": "the number of people present was so large that it was not possible for everybody to gain access to the funeral in st peter's square",
+  "source": "audio/f_01764/source.mp3",
+  "rows": [
+   {
+    "sys": "meari",
+    "asr": "Due to the large number of attendees, most were unable to enter the funeral, held in St. Peter's Square.",
+    "comet": 0.968,
+    "good": [
+     "St. Peter's Square"
+    ],
+    "bad": [],
+    "audio": "audio/f_01764/meari.mp3"
+   },
+   {
+    "sys": "sft",
+    "asr": "Unable to enter the funeral ceremony held in St. Peter's Square because too many attendees made up most of them.",
+    "comet": 0.451,
+    "good": [],
+    "bad": [],
+    "audio": "audio/f_01764/sft.mp3"
+   },
+   {
+    "sys": "gpt",
+    "asr": "So, to attend, we post it so widely that too many people want to come. So most couldn't enter the funeral held at St. Peter's Square.",
+    "comet": 0.238,
+    "good": [],
+    "bad": [
+     "we post it so widely"
+    ],
+    "audio": "audio/f_01764/gpt.mp3"
+   },
+   {
+    "sys": "gemini",
+    "asr": "The number of attendees was so large that most of them were held in St. Peter's Square for the funeral.",
+    "comet": 0.725,
+    "good": [],
+    "bad": [
+     "most of them were held"
+    ],
+    "audio": "audio/f_01764/gemini.mp3"
+   }
+  ]
+ },
+ {
+  "section": "quality",
+  "set": "fleurs",
   "id": "fleurs_01804",
   "title": "Haiti, not IT",
   "note": "Both APIs hear 아이티 (Haiti) as “IT”, and Gemini moves the institute to Nepal.",
@@ -479,8 +529,8 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "The Institute for the Justice and Democracy of Haiti reported that an independent study had indicated that Nepal's UN peacekeeping forces had unintendedly spread disease in Haiti.",
-    "comet": 0.942,
+    "asr": "The Institute for the Justice and Democracy of Haiti reported that Nepal's UN peacekeeping forces had unintentionally spread Haiti's disease, citing an independent study.",
+    "comet": 0.903,
     "good": [
      "Justice and Democracy of Haiti"
     ],
