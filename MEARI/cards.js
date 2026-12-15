@@ -466,5 +466,47 @@ window.CARDS = [
     "audio": "audio/f_01827/gemini.mp3"
    }
   ]
+ },
+ {
+  "section": "quality",
+  "set": "fleurs",
+  "id": "fleurs_01804",
+  "title": "Haiti, not IT",
+  "note": "Both APIs hear 아이티 (Haiti) as “IT”, and Gemini moves the institute to Nepal.",
+  "ko": "아이티 정의와 민주주의 연구소는 네팔의 un 평화 유지 부대가 의도치 않게 아이티에 질병을 전파시켰다는 독립적인 연구를 언급했다",
+  "ref": "the haitian institute for justice and democracy has referenced independent studies that suggest the nepalese un peacekeeping battalion unknowingly brought the disease to haiti",
+  "source": "audio/f_01804/source.mp3",
+  "rows": [
+   {
+    "sys": "meari",
+    "asr": "The Institute for the Justice and Democracy of Haiti reported that an independent study had indicated that Nepal's UN peacekeeping forces had unintendedly spread disease in Haiti.",
+    "comet": 0.942,
+    "good": [
+     "Justice and Democracy of Haiti"
+    ],
+    "bad": [],
+    "audio": "audio/f_01804/meari.mp3"
+   },
+   {
+    "sys": "gpt",
+    "asr": "The IT and Democracy Research Institute said Nepal's UN peacekeeping troops had unintentionally spread an IT -related disease, citing an indep -",
+    "comet": 0.332,
+    "good": [],
+    "bad": [
+     "IT and Democracy Research Institute"
+    ],
+    "audio": "audio/f_01804/gpt.mp3"
+   },
+   {
+    "sys": "gemini",
+    "asr": "The Institute for IT Justice and Democracy in Nepal is a UN peacekeeping force that unintentionally spread an IT disease, according to an independent study.",
+    "comet": 0.419,
+    "good": [],
+    "bad": [
+     "Institute for IT Justice and Democracy in Nepal"
+    ],
+    "audio": "audio/f_01804/gemini.mp3"
+   }
+  ]
  }
 ];
