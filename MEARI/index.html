@@ -155,6 +155,12 @@ document.querySelectorAll('.vbtn').forEach(b=>b.addEventListener('click',()=>{co
 document.querySelectorAll('.vbtn').forEach(x=>x.classList.toggle('on',x===b));v.play().catch(()=>{});}));})();
 </script>
 
+<section class="sec" aria-label="Timing">
+  <div class="sechead"><span class="label" data-i18n="tlab">FLEURS test · four sentences</span><h2 data-i18n="th">When does each system speak?</h2>
+    <p class="muted" data-i18n="tp">The Korean source and the English output of eight systems on one time axis: MEARI, GPT API, Gemini API, SeamlessStreaming and three offline models. Play the source and watch which system is speaking at each moment.</p></div>
+  <p><a href="timing.html" data-i18n="tbtn" style="display:inline-block;border:1px solid var(--line);border-radius:8px;padding:8px 14px;text-decoration:none;color:var(--ink);font-weight:500">Open the timing view →</a></p>
+</section>
+
 <section class="sec" aria-label="Overall results">
   <div class="sechead"><span class="label" data-i18n="olab">FLEURS test · all 270 sentences</span><h2 data-i18n="oh">Overall results</h2>
     <p class="muted" data-i18n="op">The examples below are selected. These are the averages over the whole test set.</p></div>
@@ -296,6 +302,7 @@ document.querySelectorAll('.vbtn').forEach(x=>x.classList.toggle('on',x===b));v.
     ksrc:"한국어 원문", refl:"정답 번역:", drop:"· 이름 빠짐",
     wh:"각 파형은 한국어 원음과 같은 시간축으로 전체 클립을 보여 줍니다. 앞쪽의 평평한 구간은 시스템이 듣기만 하고 아직 말하지 않는 시간이라, 첫 소리가 몇 초 뒤에 나올 수 있습니다. 파형을 누르거나 끌면 그 위치로 이동합니다.",
     wait:"듣는 중",
+    tlab:"FLEURS 시험 세트 · 문장 4개", th:"각 모델은 언제 말하는가", tp:"한국어 원문과 여덟 모델의 영어 출력을 같은 시간축에 놓았습니다: MEARI, GPT API, Gemini API, SeamlessStreaming, 그리고 offline 모델 셋. 원문을 틀어 놓고 매 순간 어느 모델이 말하고 있는지 볼 수 있습니다.", tbtn:"시간축 화면 열기 →",
     n_meari:"우리 모델", n_sft:"MEARI 이전", n_gpt:"상용", n_gemini:"상용"
   };
   const TIP={
