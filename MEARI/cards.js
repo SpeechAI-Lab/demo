@@ -488,6 +488,16 @@ window.CARDS = [
     "audio": "audio/f_01804/meari.mp3"
    },
    {
+    "sys": "sft",
+    "asr": "The Institute for the Justice and Democracy of Haiti mentioned that Nepal's UN peacekeeping forces inadvertently spread an illness in Haiti.",
+    "comet": 0.912,
+    "good": [
+     "Justice and Democracy of Haiti"
+    ],
+    "bad": [],
+    "audio": "audio/f_01804/sft.mp3"
+   },
+   {
     "sys": "gpt",
     "asr": "The IT and Democracy Research Institute said Nepal's UN peacekeeping troops had unintentionally spread an IT -related disease, citing an indep -",
     "comet": 0.332,
