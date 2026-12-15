@@ -4,15 +4,15 @@ window.CARDS = [
   "set": "kosp2e",
   "id": "kosp2e_stylekqc_935_3",
   "title": "Hoya (a house plant)",
-  "note": "Only MEARI keeps the plant's name; the others replace it or drop it.",
+  "note": "Only Meari keeps the plant's name; the others replace it or drop it.",
   "ko": "호야 식물이 말라있는데 물을 좀 주시겠어요",
   "ref": "The Hoya plant is dry. Can you give it some water?",
   "source": "audio/k_stylekqc_935_3/source.mp3",
   "rows": [
    {
     "sys": "meari",
-    "asr": "The Hoya plant is dried up. Could you please give it some water?",
-    "comet": 0.995,
+    "asr": "The Hoya plants are dry. Could you please give them some water?",
+    "comet": 0.997,
     "good": [
      "Hoya"
     ],
@@ -56,15 +56,15 @@ window.CARDS = [
   "set": "fleurs",
   "id": "fleurs_01876",
   "title": "Northern Marianas",
-  "note": "ST SFT turns the place into “Korean Marijuana”; Gemini into “North Berrien”.",
+  "note": "Base SFT turns the place into “Korean Marijuana”; Gemini into “North Berrien”.",
   "ko": "북 마리아나 재난관리청은 국가적으로 어떤 피해도 보고되지 않았다고 밝혔다",
   "ref": "the northern marianas emergency management office said that there were no damages reported in the nation",
   "source": "audio/f_01876/source.mp3",
   "rows": [
    {
     "sys": "meari",
-    "asr": "The Mariana Region Disaster Management Agency stated that no national damage had been reported.",
-    "comet": 0.829,
+    "asr": "Mariana Disaster Management Agency stated that no national lie damage had been reported.",
+    "comet": 0.587,
     "good": [
      "Mariana"
     ],
@@ -110,15 +110,15 @@ window.CARDS = [
   "set": "fleurs",
   "id": "fleurs_01739",
   "title": "Mecca",
-  "note": "Gemini and ST SFT mis-spell the city.",
+  "note": "Gemini and Base SFT mis-spell the city.",
   "ko": "메카 북쪽의 산 중 한 곳의 꼭대기에 자리 잡고 있는 이 동굴은 세계의 나머지 지역으로부터 완전히 고립되어 있다",
   "ref": "resting on the top of one of the mountains north of mecca the cave is completely isolated from the rest of the world",
   "source": "audio/f_01739/source.mp3",
   "rows": [
    {
     "sys": "meari",
-    "asr": "At the summit of a mountain north of Mecca, this cave stands completely isolated from the rest of the world.",
-    "comet": 0.955,
+    "asr": "This cave, situated atop a mountain north of Mecca, is completely isolated from the rest of the world.",
+    "comet": 0.987,
     "good": [
      "Mecca"
     ],
@@ -169,10 +169,10 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "Yesterday morning, two police officers were killed and more than 20 others were injured in an explosive vehicle bomb at a police station in Gaziantep, Turkey.",
-    "comet": 0.978,
+    "asr": "Last morning, two police officers were killed and more than 20 others were injured in a vehicle bomb that exploded at a police station in Gaziantep 2, Turkey.",
+    "comet": 0.936,
     "good": [
-     "Gaziantep, Turkey"
+     "Gaziantep"
     ],
     "bad": [],
     "audio": "audio/f_01848/meari.mp3"
@@ -216,17 +216,17 @@ window.CARDS = [
   "set": "kosp2e",
   "id": "kosp2e_covid_author173_26_female_5_2",
   "title": "KakaoTalk, Instagram",
-  "note": "ST SFT drops both app names and half of the sentence.",
+  "note": "Base SFT drops both app names and half of the sentence.",
   "ko": "그만큼 친구를 만나기도 어려워져서 카카오톡이나 인스타그램으로 서로의 소식을 확인하고 연락을 주고받고 있는데 이렇게 자주 만나지 못하는데도 연락을 이어나가 주는 친구들이 참 고맙다",
   "ref": "It was hard to even hang out with friends, so we contacted each other via KakaoTalk or Instagram to check on each other. I was thankful for my buddies who kept in touch, even though we didn’t meet in person for so long.",
   "source": "audio/k_covid_author173_26_female_5_2/source.mp3",
   "rows": [
    {
     "sys": "meari",
-    "asr": "As it became that difficult to meet friends, we check each other's news on KakaoTalk or Instagram and keep in touch. But even though we can't see each other that often, I'm really grateful that my friends still stay in touch with me.",
-    "comet": 0.855,
+    "asr": "As it has become that difficult to meet friends, we check up on each other through Kakao Talk or Instagram and keep in touch. Even though we can't meet this often, I'm truly grateful to my friends who keep in touch with me.",
+    "comet": 0.869,
     "good": [
-     "KakaoTalk",
+     "Kakao Talk",
      "Instagram"
     ],
     "bad": [],
@@ -269,17 +269,17 @@ window.CARDS = [
   "set": "kosp2e",
   "id": "kosp2e_stylekqc_1126_6",
   "title": "Instagram DM",
-  "note": "ST SFT drops “Instagram”.",
+  "note": "Base SFT drops “Instagram”.",
   "ko": "인스타에서 디엠 어떻게 보냄?",
   "ref": "On Instagram, how can I send a DM?",
   "source": "audio/k_stylekqc_1126_6/source.mp3",
   "rows": [
    {
     "sys": "meari",
-    "asr": "How did you send the DM from Instagram?",
+    "asr": "How did you send the DM on Instagram?",
     "comet": 0.972,
     "good": [
-     "DM from Instagram"
+     "DM on Instagram"
     ],
     "bad": [],
     "audio": "audio/k_stylekqc_1126_6/meari.mp3"
@@ -380,10 +380,10 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "Do not defile the site by scratching or scribbling on the structures.",
-    "comet": 0.932,
+    "asr": "Do not dirty the site by scraping or scribbling on the structure.",
+    "comet": 0.939,
     "good": [
-     "scratching or scribbling"
+     "scraping or scribbling"
     ],
     "bad": [],
     "audio": "audio/f_01791/meari.mp3"
@@ -428,8 +428,8 @@ window.CARDS = [
   "rows": [
    {
     "sys": "meari",
-    "asr": "The crust is approximately 70 kilometers deep, and the distant side is approximately 100 kilometers thick.",
-    "comet": 0.978,
+    "asr": "The crust is approximately 70 kilometers thick the near side and 100 kilometers thick the distant side.",
+    "comet": 0.903,
     "good": [
      "70 kilometers",
      "100 kilometers thick"
@@ -472,15 +472,15 @@ window.CARDS = [
   "set": "fleurs",
   "id": "fleurs_01764",
   "title": "St. Peter's Square",
-  "note": "MEARI keeps the meaning: most people could not get in.",
+  "note": "Meari keeps the meaning: most people could not get in.",
   "ko": "참석한 인원수가 너무 많은 나머지 대부분이 성 베드로 광장에서 치러진 장례식에 입장할 수 없었습니다",
   "ref": "the number of people present was so large that it was not possible for everybody to gain access to the funeral in st peter's square",
   "source": "audio/f_01764/source.mp3",
   "rows": [
    {
     "sys": "meari",
-    "asr": "Due to the large number of attendees, most were unable to enter the funeral, which was held in St. Peter's Square.",
-    "comet": 0.972,
+    "asr": "Due to the large number of attendees, most were unable to enter the funeral, held in St. Peter's Square.",
+    "comet": 0.968,
     "good": [
      "St. Peter's Square"
     ],
